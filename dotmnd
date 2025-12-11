@@ -1,0 +1,16 @@
+GET /metadata/{tokenId}
+
+Get metadata for a specific .mnd domain NFT by its token ID.
+
+Example Request:
+GET https://api.dotmnd.space/metadata/1
+Example Response:
+{
+  "name": "satoshi.mnd",
+  "description": "satoshi.mnd is a permanent NFT domain...",
+  "image": "#",
+  "attributes": [...]
+}
+
+
+More information :  https://api.dotmnd.space/
